@@ -1,6 +1,6 @@
 * **Configurable:**
   * Adjustable size, name, and player can be specified when spawning.
-  * Properties are highly configurable in the `pet_properties` file located in the `plugin/BlockPets` folder.
+  * Properties are highly configurable in the `pet_properties` file located in the `plugins/BlockPets` folder.
   * Pet spawning of most monster types and being able to remove them.
 * **Defence:** Attacking a pet or their owner makes the pet enraged.
 * **Inventories:** Every pet has an inventory. Give a pet an inventory by tapping them with a chest and open it with an empty hand.
