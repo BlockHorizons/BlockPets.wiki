@@ -2,8 +2,13 @@
   * Adjustable size, name, and player can be specified when spawning.
   * Pet spawning of most monster types and being able to remove them.
   * Properties are highly configurable in the `pet_properties` file located in the `plugins/BlockPets` folder.
-* **Defence:** Attacking a pet or their owner makes the pet enraged.
-* **Inventories:** Every pet has an inventory. Give a pet an inventory by tapping them with a chest and open it with an empty hand.
+* **Defence:**
+  * Attacking a pet makes the pet enraged.
+  * Attacking a pet's owner makes the pet enraged.
+* **Inventories:**
+  * Every pet has a 27-slot inventory.
+  * Give a pet an inventory by tapping them with a chest.
+  * View a pet's inventory by tapping them with an empty hand.
 * **Levelling:**
   * Angry pets that kill enemies get experience which they use to level up.
   * Pets have tiers, with speeds connected to those.
